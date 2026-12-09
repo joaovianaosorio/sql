@@ -1,5 +1,6 @@
 -- ============================================================
 -- BANCO DE DADOS: Loja_Joins
+-- NOME: João Vitor Viana Osório - GU3079414
 -- ATIVIDADE: LEFT JOIN e RIGHT JOIN
 -- ============================================================
 
